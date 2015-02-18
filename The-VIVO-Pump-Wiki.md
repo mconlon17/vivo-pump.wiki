@@ -1,6 +1,6 @@
 The VIVO Pump (under development), provides a means for managing VIVO data using spreadsheet.  Rows and columns in the spreadsheet represent data in VIVO.
 
-See [Issues]() for work in progress, features to be added, bugs to be addressed.
+See [Issues](https://github.com/mconlon17/vivo-pump/issues) for work in progress, features to be added, bugs to be addressed.
 
 A manual (book?) is planned describing use of the pump. 
 
