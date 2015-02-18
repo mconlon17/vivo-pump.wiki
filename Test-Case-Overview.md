@@ -8,7 +8,7 @@ filter improvements to the data.  Subsequent round trips will be operating on th
 1. Change entities.  See below.  Changes are at the element level.
 1. Delete entities.  This is done using the "remove" column in the spreadsheet.
 
-## Element level Tests
+# Element level Tests
 
 Individual elements in the spreadsheet are identified by row (entity) and column (path definition).  Path definitions lead to objects in VIVO triples.  
 
@@ -41,6 +41,3 @@ The definitions support various functions through components of the software.  E
  1. Filter test.  Unit tests of filters.  Round trip testing of filters.
  1. Enumeration tests.  Unit tests of enumerations.  Round trip testing of enumerations.
  1. Handler tests.  Each handler (photo, TBA) will need unit and integration tests.
-
----
-[Home](https://github.com/mconlon17/vivo-pump/wiki/)
