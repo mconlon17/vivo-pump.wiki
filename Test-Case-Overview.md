@@ -29,7 +29,7 @@ Unique|	Length|  ADC  | Examples
  No   |    2  |   Add | Grant Investigators; Org URL
  No   |    2  | Change| Grant Investigators; Org URL
  No   |    2  | Delete| Grant Investigators; Org URL
- No   |    3  |   Add | Grant Start Date
+ No   |    3  |   Add | Grant End Date
  No   |    3  | Change| Grant End Date
  No   |    3  | Delete| Grant End Date
 
