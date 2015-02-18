@@ -1,3 +1,7 @@
-Welcome to the vivo-pump wiki!
+The VIVO Pump (under development), provides a means for managing VIVO data using spreadsheet.  Rows and columns in the spreadsheet represent data in VIVO.
 
-[Test Case Overview](https://github.com/mconlon17/vivo-pump/wiki/Test_Case_Overview)
+See [Issues]() for work in progress, features to be added, bugs to be addressed.
+
+A manual (book?) is planned describing use of the pump. 
+
+[Test Case Overview](https://github.com/mconlon17/vivo-pump/wiki/Test-Case-Overview)
