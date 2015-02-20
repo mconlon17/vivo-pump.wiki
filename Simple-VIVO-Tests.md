@@ -5,23 +5,23 @@ Simple VIVO is a command line interface to the Pump.
 Function  | Verbose | Def    |  Spreadsheet | Example
 ----------+---------+--------+--------------+--------
 get       |    Yes  |  None  |   None       | sv -v 
-get       |    Yes  |  None  |   Good       |
-get       |    Yes  |  None  |   Poor       |
-get       |    Yes  |  Good  |   None       |
-get       |    Yes  |  Good  |   Good       |
-get       |    Yes  |  Good  |   Poor       |
-get       |    Yes  |  Poor  |   None       |
-get       |    Yes  |  Poor  |   Good       |
-get       |    Yes  |  Poor  |   Poor       |
-get       |    No   |  None  |   None       |
-get       |    No   |  None  |   Good       |
-get       |    No   |  None  |   Poor       |
-get       |    No   |  Good  |   None       |
-get       |    No   |  Good  |   Good       |
-get       |    No   |  Good  |   Poor       |
-get       |    No   |  Poor  |   None       |
-get       |    No   |  Poor  |   Good       |
-get       |    No   |  Poor  |   Poor       |
+get       |    Yes  |  None  |   Good       | sv
+get       |    Yes  |  None  |   Poor       | sv
+get       |    Yes  |  Good  |   None       | sv
+get       |    Yes  |  Good  |   Good       | sv
+get       |    Yes  |  Good  |   Poor       | sv
+get       |    Yes  |  Poor  |   None       | sv
+get       |    Yes  |  Poor  |   Good       | sv
+get       |    Yes  |  Poor  |   Poor       | sv
+get       |    No   |  None  |   None       | sv
+get       |    No   |  None  |   Good       | sv
+get       |    No   |  None  |   Poor       | sv
+get       |    No   |  Good  |   None       | sv
+get       |    No   |  Good  |   Good       | sv
+get       |    No   |  Good  |   Poor       | sv
+get       |    No   |  Poor  |   None       | sv
+get       |    No   |  Poor  |   Good       | sv
+get       |    No   |  Poor  |   Poor       | sv
 update    |    Same |  Same  |   Same       | Same 18 cases
 summarize |    Same |  Same  |   Same       | Same 18 cases
 serialize |    Same |  Same  |   Same       | Same 18 cases
