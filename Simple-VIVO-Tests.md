@@ -4,7 +4,7 @@ Simple VIVO is a command line interface to the Pump.
 
 Function  | Verbose | Def    |  Spreadsheet | Example
 ----------+---------+--------+--------------+--------
-get       |    Yes  |  None  |   None       |
+get       |    Yes  |  None  |   None       | sv -v 
 get       |    Yes  |  None  |   Good       |
 get       |    Yes  |  None  |   Poor       |
 get       |    Yes  |  Good  |   None       |
@@ -23,6 +23,5 @@ get       |    No   |  Poor  |   None       |
 get       |    No   |  Poor  |   Good       |
 get       |    No   |  Poor  |   Poor       |
 update    |    Same |  Same  |   Same       | Same 18 cases
-update    |    Same |  Same  |   Same       | Same 18 cases
-summarize |
-serialize |
+summarize |    Same |  Same  |   Same       | Same 18 cases
+serialize |    Same |  Same  |   Same       | Same 18 cases
