@@ -17,9 +17,9 @@ Unique|	Length|  ADC  | Examples
  Yes  |    1  |   Add | Building Abbreviation
  Yes  |    1  | Change| Building Abbreviation
  Yes  |    1  | Delete| Building Abbreviation
- Yes  |    2  |   Add | Org Mailing Address AddressLine2
- Yes  |    2  | Change| Org Mailing Address AddressLine2
- Yes  |    2  | Delete| Org Mailing Address AddressLine2
+ Yes  |    2  |   Add | Org Mailing Address Zip
+ Yes  |    2  | Change| Org Mailing Address Zip
+ Yes  |    2  | Delete| Org Mailing Address Zip
  Yes  |    3  |   Add | Grant Start Date
  Yes  |    3  | Change| Grant Start Date
  Yes  |    3  | Delete| Grant Start Date
