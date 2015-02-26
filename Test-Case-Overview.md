@@ -14,9 +14,9 @@ Individual elements in the spreadsheet are identified by row (entity) and column
 
 Unique|	Length|  ADC  | Examples
 ------|-------|-------|------------
- Yes  |    1  |   Add | Org Overview
- Yes  |    1  | Change| Org Overview
- Yes  |    1  | Delete| Org Overview
+ Yes  |    1  |   Add | Building Abbreviation
+ Yes  |    1  | Change| Building Abbreviation
+ Yes  |    1  | Delete| Building Abbreviation
  Yes  |    2  |   Add | Org Mailing Address AddressLine2
  Yes  |    2  | Change| Org Mailing Address AddressLine2
  Yes  |    2  | Delete| Org Mailing Address AddressLine2
