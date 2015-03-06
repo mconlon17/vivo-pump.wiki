@@ -23,9 +23,9 @@ Unique|	Length|  ADC  | Examples
  Yes  |    3  |   Add | Grant Start Date
  Yes  |    3  | Change| Grant Start Date
  Yes  |    3  | Delete| Grant Start Date
- No   |    1  |   Add | Grant Concepts
- No   |    1  | Change| Grant Concepts
- No   |    1  | Delete| Grant Concepts
+ No   |    1  |   Add | Person Research Area(s)
+ No   |    1  | Change| Person Research Area(s)
+ No   |    1  | Delete| Person Research Area(s)
  No   |    2  |   Add | Grant Investigators; Org URL
  No   |    2  | Change| Grant Investigators; Org URL
  No   |    2  | Delete| Grant Investigators; Org URL
