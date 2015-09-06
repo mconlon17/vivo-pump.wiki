@@ -5,10 +5,10 @@ spreadsheets represent data in VIVO.  The Pump update method takes spreadsheet d
 returns VIVO RDF (add and subtract) for updating VIVO with the values in the spreadsheet.  The Pump get methods
 uses the definition file and the data in VIVO to create a spreadsheet.  Schematically:
 
-    Spreadsheet Data    =>    The Pump    =>    VIVO RDF (the update method)
+    Spreadsheet Data    =>   The Pump      =>    VIVO RDF (the update method)
                           + definition file
     
-    Spreadsheet Data    <=  The Pump      <=    VIVO RDF (the get method)
+    Spreadsheet Data    <=   The Pump      <=    VIVO RDF (the get method)
                           + definition file
   
 The same definition file can be used for get and update, and the spreadsheet resulting from a get can be used in a
