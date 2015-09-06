@@ -1,5 +1,3 @@
-# Using the Pump
-
 The Pump can be used from the command line, using a delivered main program called Simple VIVO (`sv`)
 
     sv -defn my_definition_file.json -src my_spreadsheet_file.csv -a get
