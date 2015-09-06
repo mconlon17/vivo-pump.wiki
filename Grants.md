@@ -1,0 +1,1 @@
+Relatively straightforward relationship between investigators and sponsors and administering organization.
