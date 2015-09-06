@@ -1,4 +1,3 @@
-# The Pump API
 The Pump API is the collection of exposed elements that define how other software and users interact with the Pump.
 
 The Pump API consists of:
