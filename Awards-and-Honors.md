@@ -1,0 +1,1 @@
+Conceptually similar to positions and educational background, but as a relationship.  AwardReceipt with date and references to the person receiving the Receipt and the Award received.
