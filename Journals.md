@@ -1,0 +1,1 @@
+Pre-load, plus manage.  Include sjr, isn, eissn, link to publishers.
