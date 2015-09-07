@@ -13,7 +13,7 @@ configuration is using a comma separated file.
 You tell Simple VIVO the name of your spreadsheet and the name of your definition file.  That's it.  Simple VIVO
 will add the data in your spreadsheet to the data in VIVO.
 
-Let's say you wanted to add some new publications to your VIVO and your publications are stored in a spreadsheet called pubs.csv.  Let's further assume that you have a definition file that defines your spreadsheet -- many such definition files are provided with Simple VIVO -- see [Provided Data Scenarios](/#provided-data-scenarios) below. You would use:
+Let's say you wanted to add some new publications to your VIVO and your publications are stored in a spreadsheet called pubs.csv.  Let's further assume that you have a definition file that defines your spreadsheet -- many such definition files are provided with Simple VIVO -- see [[Provided Data Scenarios|simple-vivo#provided-data-scenarios] below. You would use:
 
     python sv.py -a update -defn pubs_def.json -src pubs.csv
 
