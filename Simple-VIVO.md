@@ -90,4 +90,4 @@ Follow one of the provided scenarios to manage data in your VIVO. The most commo
 
 ## Adding Scenarios
 
-Adding new scenarios requires a knowledge of the VIVO ontologies, as well as knowledge of the [[Pump Definition File|pump-definition-file].  Studying the provided scenarios and the descriptions provided in this wiki will get you started.  You will find support on-line on the VIVO email lists and in the [VIVO Wiki](http://wiki.duraspace.org/display/VIVO).
+Adding new scenarios requires a knowledge of the VIVO ontologies, as well as knowledge of the [[Pump Definition File|pump-definition-file]].  Studying the provided scenarios and the descriptions provided in this wiki will get you started.  You will find support on-line on the VIVO email lists and in the [VIVO Wiki](http://wiki.duraspace.org/display/VIVO).
