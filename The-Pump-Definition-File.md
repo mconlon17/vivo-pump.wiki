@@ -53,17 +53,58 @@ The remainder of this document describes the elements, their purpose and whether
 
 ## entity_def\*
 
-### order_by
+The entity_def includes elements used to describe the rows of the spreadsheet.
 
 ### entity_sparql\*
 
 ### type\*
+Indicates the rdf:type of each row of the spreadsheet.  In an update, each new entity will have this type.  The VIVO
+inferencer will supply "parent" types from the ontology.  So, for example, indicating that the rows are type
+PopulatedPlace, the inferencer will supply the parents: Continuant (obo), Entity (obo), Geographic Location (vivo), 
+Geographic Region (vivo), Geopolitical Entity (vivo), Immaterial Entity (obo), Independent Continuant (obo), 
+Location (vivo), Populated Place (vivo), Spatial Region (obo), Thing.
+
+### order_by
+
+Indicates the name of a column or columns that will be used to order the resulting spreadsheet.  If no order by is
+given, the resulting data will be provided in URI order.
 
 ## column_defs\*
 
+The column_defs specify the columns of the spreadsheet.  There is one column name for each column in the spreadsheet.
+
+Two column names are reserved words, used by the Pump:
+
+Name   | Purpose
+-------|--------
+uri    | will contain the URI of the entity.
+remove | The remove column is optional.  
+
+If present, it can be used to remove entities from VIVO during an update by
+putting the word "remove" on a row in the spreadsheet in the remove column.
+
+For a get, the column_defs define the output spreadsheet.  The resulting spreadsheet will contain one column for each
+column_def, plus a URI column.  The columns in the spreadsheet will appear in the order of the column_defs in the
+definition file.
+
+For an update, the the source spreadsheet may contain columns not defined in the definition file.  These columns are 
+ignored.  The definition file may contain column_defs not found in the source file.  These column_defs are ignored.
+RDF is generated only for columns found in *both* the column_defs and the columns of the source spreadsheet.
+
 ### Column name\*
 
-#### The Column path is a list\*
+Column names are specified in the definition file as shown in the example ("name" and "state").  Column names can
+be any length, upper and or lower case, with or without punctuation and spaces.  
+
+Whatever appears as a column name
+in the definition file will appear as a column name in the output spreadsheet produced by get.
+  
+In an update, the column name in the source must match the column name in the definition file *exactly*.  Simple
+column names are preferred as a consequence.
+
+#### The column_def is a list\*
+
+Each column_def is a list, as indicated by the brackets \[ \].  
 
 #### predicate\*
 
