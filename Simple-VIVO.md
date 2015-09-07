@@ -6,6 +6,29 @@
 
 ## Data In
 
+Getting data into VIVO is simple using Simple VIVO.  You put the data you would like to add in a spreadsheet and save it as a "CSV File" -- a comma separated value file.  You can also use a tab separated file (TSV) or use any
+delimiter of your choosing (specified in the configuration parameters of Simple VIVO.  For now, let's assume your
+configuration is using a comma separated file.
+
+You tell Simple VIVO the name of your spreadsheet and the name of your definition file.  That's it.  Simple VIVO
+will add the data in your spreadsheet to the data in VIVO.
+
+Let's say you wanted to add some new publications to your VIVO and your publications are stored in a spreadsheet called pubs.csv.  Let's further assume that you have a definition file that defines your spreadsheet -- many such definition files are provided with Simple VIVO -- see [[Provide Data Scenarios|#Provided Data Scenarios]] below. You would use:
+
+    python sv.py -a update -defn pubs_def.json -src pubs.csv
+
+The data in pubs.csv will now be in VIVO!  Simple.
+
+Let's look at the items on the command line to see what each signifies:
+
+`python sv.py` is the way we tell our system to run the Simple VIVO program.  Your system administrator can confirm that this will work on your system.
+
+`-a update` tells Simple VIVO that you want to update VIVO, using data from a source spreadsheet according to a definition.
+
+`-defn pubs_def.json` tells Simple VIVO that you have a definition file called `pubs_def.json` that you would like to use to define the columns in your spreadsheet for the purpose of updating VIVO.
+
+`-src pubs.csv` tells Simple VIVO that you have a data file called `pubs.csv` that will provide values to be added to VIVO.
+
 ## Data Out
 
 Getting data out of VIVO is simple using Simple VIVO.  You specify the name of a definition file and the name of the file you want to store the data in.  Simple VIVO uses the definition file to access your VIVO, retrieve the data,
