@@ -2,14 +2,14 @@
 
 The VIVO Pump (under development), provides a means for managing VIVO data using spreadsheets.  Rows and columns in 
 spreadsheets represent data in VIVO.  The Pump update method takes spreadsheet data, and a definition file, and 
-returns VIVO RDF (add and subtract) for updating VIVO with the values in the spreadsheet.  The Pump get methods
+returns VIVO RDF (add and subtract) for updating VIVO with the values in the spreadsheet.  The Pump get method
 uses the definition file and the data in VIVO to create a spreadsheet.  Schematically:
 
-    the update method:  Spreadsheet Data    =>   The Pump      =>    VIVO RDF
-                                               + definition file
+    update method:  Spreadsheet Data    =>   The Pump      =>    VIVO RDF   =>   VIVO
+                                           + definition file
     
-    the get method:     Spreadsheet Data    <=   The Pump      <=    VIVO RDF
-                                               + definition file
+    get method:     Spreadsheet Data    <=   The Pump      <=    VIVO RDF   <=   VIVO
+                                           + definition file
   
 The same definition file can be used for get and update, and the spreadsheet resulting from a get can be used in a
 subsequent update, providing a "round trip" capability.  That is, you can get" data, improve it manually or
