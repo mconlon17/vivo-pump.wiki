@@ -192,30 +192,122 @@ length four paths will be flagged as invalid.
 
 #### predicate\*
 
+The "predicate" key name is required in each element of the path.  See above.
+
 ##### ref\*
+
+Used to specify the uri of the predicate
 
 ##### single\*
 
+Used to indicate whether the predicate is single valued (true) or multi-valued (false).
+
 ##### include
+
+Used to specify values that must be included by default in a multi-valued predicate.
 
 #### object\*
 
+The "object" key name is required in each element of the path.  See above.
+
 ##### datatype
+
+Specifies the datatype of the literal object.  xsd datatypes are supported:
+
+datatype    |  Usage
+------------|---------------
+xsd:integer | When literal values must be integers.  Ranks, for example.
+xsd:string  | When literal values are strings.
+xsd:datetime| For all VIVO dates and date times
+xsd:boolean | Rare
+xsd:decimal | For decimal numbers suh as dollar amounts
+xsd:anyURI  | For literal values that are URI, wuch as web page addresses
 
 ##### literal\*
 
+True if the object is a literal value, False if the object is a reference to an entity.
+
 ##### name
+
+Used to indicate the name of an intermediate object in a multi-step path
 
 ##### enum
 
+Used to specify enumerations that are used to substitute one value for another.  Enumerations are very handy in VIVO 
+data management.
+
 ##### filter
 
-##### handler
+Filters are simple functions that take the value supplied and "improve" it, typically by correcting misspellings,
+formatting, expanding abbreviations, improving the use of upper and lower case, and other simple improvements.
+
+The Pump provides filters which can be used to improve the data quality of VIVO.
+
+Filter                      |  Usage
+----------------------------|------------------------------------------------------------------
+improve_title               |  Used on publication and grant titles
+improve_course_title        |  SPEC TOP IN AGRIC => Special Topics in Agriculture
+improve_jobcode_description |  AST PROF => Assistant Professor
+improve_email               |  Returns RFC standard email addresses
+improve_phone_number        |  Returns ITU standard phone numbers
+improve_date                |  Returns yyyy-mm-dd
+improve_dollar_amount       |  Strings which should contain dollar amounts (two decimal digits)
+improve_sponsor_award_id    |  For NIH style sponsor award ids
+improve_deptid              |  For department identifiers (eight digits, may start with zero)
+improve_display_name        |  When displaying the whole name (not name parts) of a person
+
+Example for publication titles:
+
+    "title": [
+        {
+            "predicate": {
+                "single": true, 
+                "ref": "http://www.w3.org/2000/01/rdf-schema#label"
+            }, 
+            "object": {
+                "filter": "improve_title", 
+                "literal": true
+            }
+        }
+    ]
+
+##### handler (future)
+
+A handler can be added to an object to indicate that special processing is required in addition to the normal 
+operation of the pump.  An example is photo processing.  The name of the photo file is the object literal value,
+but this is not sufficient for a photo to appear in VIVO.  The photo file must be copied to a specific location 
+on the VIVO server.  A photo handler can perform this action.
+
+*Note:  Handlers are a future feature and are not available in the current version of the Pump.*
 
 ##### type
 
+Intermediate objects in multi-length paths will be generated as needed by an update.  These new intermediate objects
+will be given the type as specified.  The VIVO inferencer will supply all parent types.
+
 ##### lang
+
+The RDF Lang attribute can be specified for the object.  An example is shown below
+
+    "name": [
+        {
+            "predicate": {
+                "single": true,
+                "ref": "http://www.w3.org/2000/01/rdf-schema#label"
+            },
+            "object": {
+                "literal": true,
+                "lang": "en-US"
+            }
+        }
+    ],
+    
+Object literal values will have the lang attribute in the RDF.
 
 ##### qualifier
 
+Use a qualifier to specify an additional condition which must be met to specify the path to the attribute.
+
 ##### label
+
+Use the label to specify a label to be added to the intermediate object constructed by the Pump during an update.
