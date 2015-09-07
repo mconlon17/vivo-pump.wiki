@@ -104,7 +104,91 @@ column names are preferred as a consequence.
 
 #### The column_def is a list\*
 
-Each column_def is a list, as indicated by the brackets \[ \].  
+Each column_def is a list, as indicated by the brackets \[ \].  These lists describe the "path" from the entity to 
+the attribute represented by the column value.  Paths may be of length 0, 1, 2 or 3.  Lists of length zero are used
+to specify desired columns that will not be processed.  For example:
+
+    notes: [
+    ]
+    
+is valid and indicates that the spreadsheet has (update) or will have (get) a column called "notes".  Nothing will be
+done with this column.
+
+A length one list indicates that the entity has a predicate which has an object. Many VIVO attributes can be specified
+using length one paths.  A common example is label.  The label of an entity is specified using a triple of the form
+
+    <entity_uri>  rdfs:label  "label_literal_value"
+    
+See the cities example above.  It specified that the first column of the spreasheet will be called "name".  This 
+column is then defined to be a length 1 path (the list has one element).  The element is a dictionary as indicated by 
+the brackets.  The dictionary has two key values, "predicate" and "object".  This is *required*.  Every column
+definition is a list, every list element is a dictionary, every dictionary has two key values, "predicate" and object".
+
+So for a length one path, this looks like:
+
+    "name": [
+        {
+            "predicate": {
+            },
+            "object": {
+            }
+        }
+    ]
+    
+So for a length two path, this looks like:
+
+    "name": [
+        {
+            "predicate": {
+            },
+            "object": {
+            }
+        },
+        {
+            "predicate": {
+            },
+            "object": {
+            }
+        }
+    ]
+    
+There are two dictionaries in the list.  Each dictionary has exactly two elements.  One element must have the 
+key "predicate," the other has the key "object."  The length two path definition indicates that the entity
+has a predicate that refers to an intermediary object, and that object in turn has a predicate and that the object 
+of the second predicate is the attribute that appears in the spreadsheet.  While this appears to be complex
+at first, it becomes clearer as examples are studied, and figures showing these relationships are examined.
+
+Length three paths are similar.  The length three column_def looks like:
+
+    "name": [
+        {
+            "predicate": {
+            },
+            "object": {
+            }
+        },
+        {
+            "predicate": {
+            },
+            "object": {
+            }
+        },
+        {
+            "predicate": {
+            },
+            "object": {
+            }
+        }
+    ]
+    
+And the meaning is analogous to the length two path.  The entity has a predicate the refers to an intermediate
+object that in turn has a predicate referring to a second intermediate object that in turns refers to an object that
+is the attribute that appears in the spreadsheet.  VIVO has a number of three length paths attributes as you will see
+in the examples. 
+
+There are no four length paths in VIVO and length four paths are not supported by the Pump.  Definition files with
+length four paths will be flagged as invalid.
+
 
 #### predicate\*
 
