@@ -1,5 +1,3 @@
-# Intro to the Pump
-
 The VIVO Pump (under development), provides a means for managing VIVO data using spreadsheets.  Rows and columns in 
 spreadsheets represent data in VIVO.  The Pump update method takes spreadsheet data, and a definition file, and 
 returns VIVO RDF (add and subtract) for updating VIVO with the values in the spreadsheet.  The Pump get methods
