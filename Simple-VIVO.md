@@ -61,7 +61,7 @@ It is common to get data from VIVO, improve it in some way, and then provide it 
 
     `python sv.py -a get -defn org_def.json -src org.csv`
 
-1. Open `orgs.csv` in Excel or your favorit spreadsheet editor and make changes as needed -- provide missing phone numbers, URLs or making other changes such as correcting spelling in names or organizations.
+1. Open `orgs.csv` in Excel or your favorite spreadsheet editor and make changes as needed -- provide missing phone numbers, URLs or making other changes such as correcting spelling in names or organizations.
 1.  Put the improved data back in VIVO:
 
     `python sv.py -a update -defn org_def.json -src org.csv`
