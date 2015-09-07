@@ -17,7 +17,7 @@ Let's say you wanted to add some new publications to your VIVO and your publicat
 
     python sv.py -a update -defn pubs_def.json -src pubs.csv
 
-The data in pubs.csv will now be in VIVO!  Simple.
+The data in `pubs.csv` will now be in VIVO.  Simple.
 
 Let's look at the items on the command line to see what each signifies:
 
