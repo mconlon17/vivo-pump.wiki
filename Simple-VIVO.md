@@ -51,6 +51,23 @@ provide an error message to that effect.
 
 `-src faculty.csv`  indicates to Simple VIVO that the output spreadsheet will be called `faculty.csv`.  Once Simple VIVO runs, you will have a new file called `faculty.csv`.  You will be able to open the spreadsheet in Excel, Numbers, a text editor or other program.
 
+## Round Tripping
+
+Getting data into VIVO and getting data out look very similar.  The only difference is the action.  The same definition file is used to get the data and to update the data.  This insures that a spreadsheet that was produced by a "get" can be used by an "update".  
+
+It is common to get data from VIVO, improve it in some way, and then provide it back to VIVO.  Suppose we were managing the organizations of our institution.  We may have noticed that several of the institutions in our VIVO were missing URLs to their web pages, or missing phone numbers.  We could use the steps below to improve the organizational data in our VIVO:
+
+1.  Get the organizational data from VIVO:
+
+    python sv.py -a get -defn org_def.json -src org.csv
+
+1. Open `orgs.csv` in Excel or your favorit spreadsheet editor and make changes as needed -- provide missing phone numbers, URLs or making other changes such as correcting spelling in names or organizations.
+1.  Put the improved data back in VIVO:
+
+    python sv.py -a update -defn org_def.json -src org.csv
+
+These steps are very common -- we get data from VIVO, improve it, and put the improved data back in VIVO.
+
 ## Provided Data Scenarios
 
 Follow one of the provided scenarios to manage data in your VIVO. The most common scenarios for managing data regarding the scholarship of your institution are provided.
