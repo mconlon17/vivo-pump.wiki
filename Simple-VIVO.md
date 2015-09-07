@@ -2,7 +2,33 @@
 
 ## The Basic Idea
 
+What if we could manage the data in VIVO using spreadsheets?
+
+That's the basic idea behind "Simple VIVO" a tool for using the VIVO Pump to take spreadsheet data and put into VIVO (called an update) and to get data from VIVO and put it in a spreadsheet (called a get).
+
+Spreadsheets have rows and columns.  The rows in the spreadsheet will correspond to "things" in VIVO.  Depending on the scenario, your spreadsheet might contain people, publications, grants, courses or other kinds of things.
+
+The columns in your spreadsheet will correspond to attributes of things in VIVO.  So, for example, if you are working with people, your columns might contain attributes such as "name" and "phone number".
+
+For each row in each column, your spreadsheet has a cell.  Cells correspond to the values that will be in VIVO. In Simple VIVO you can have one of three different things in each cell:
+
+1.  Your cell contains a value.  That value will be used to update VIVO.
+1.  Your cell contains the word "None."  None is a special word in Simple VIVO.  It means that VIVO will be updated to remove whatever value is currently in VIVO.  If you have None in a cell for the phone number of a person, then
+whatever phone number is currently in VIVO will be removed.
+1.  Your cell is empty or blank.  Blank is also a special value for Simple VIVO.  It means "do nothing."  Whatever value VIVO might have for the attribute is left unchanged.
+
+Using these three things, you can manage data in your VIVO using a spreadsheet.  
+
 ## An Example
+
+Suppose we have data in our VIVO on our faculty. Three of the faculty members are shown below:
+
+URI | Name | Phone Number
+---|---|---
+http://my.school.edu/individual/n123321 | Jones, Catherine | 345-8999
+http://my.school.edu/individual/n467823 | Pinckey, William | (404) 345-8991
+http://my.school.edu/individual/n858832 | Hernandez, Juan |
+
 
 ## Data In
 
