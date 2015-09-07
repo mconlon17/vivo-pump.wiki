@@ -29,6 +29,36 @@ http://my.school.edu/individual/n123321 | Jones, Catherine | 345-8999
 http://my.school.edu/individual/n467823 | Pinckey, William | (404) 345-8991
 http://my.school.edu/individual/n858832 | Hernandez, Juan |
 
+In reviewing this data, we find we would like to make the following changes:
+
+1. Catherine's phone number should have an area code
+1. William's last name is misspelled and should not have a "c"
+1. William has left the university and his phone number should be removed
+1. Juan's phone number should be provided.
+
+We prepare an update set of data containing the following entries:
+
+URI | Name | Phone Number
+---|---|---
+http://my.school.edu/individual/n123321 || (404) 345-8999
+http://my.school.edu/individual/n467823 | Pinkey, William | None
+http://my.school.edu/individual/n858832 | Hernandez, Juan | (404) 345-8993
+
+This update spreadsheet can be considered a set of instructions to Simple VIVO.  We can read it say the following:
+
+1. For the individual with URI http://my.school.edu/individual/n123321, leave the name unchanged (it is blank and blank means "do nothing") and change the phone number to (404) 345-8999.
+1. For the individual with URI http://my.school.edu/individual/n467823, change the name as shown and remove the phone number (None means remove whatever value you find)
+1. For the individual with URI http://my.school.edu/individual/n858832, change the name as shown (Simple VIVO will notice that the name you gave is the name that is already in VIVO and so no change will actually be made. This is very handy.  It means you can get data from VIVO and change only the items that need improving.  All the other items can be left as they came from VIVO.  The update will leave them untouched) and change the phone number to (404) 345-8993.
+
+When the update is performed, the data in VIVO will look like:
+
+URI | Name | Phone Number
+---|---|---
+http://my.school.edu/individual/n123321 | Jones, Catherine | (404) 345-8999
+http://my.school.edu/individual/n467823 | Pinkey, William |
+http://my.school.edu/individual/n858832 | Hernandez, Juan | (404) 345-8993
+
+Everything looks good.  The names and phone numbers are all correct.
 
 ## Data In
 
