@@ -10,4 +10,8 @@
 
 ## Provided Data Scenarios
 
+Follow one of the provided scenarios to manage data in your VIVO. The most common scenarios for managing data regarding the scholarship of your institution are provided.
+
+* [Dates](https://github.com/mconlon17/vivo-pump/wiki/dates)
+
 ## Adding Scenarios
