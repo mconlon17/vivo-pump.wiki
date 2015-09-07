@@ -1,8 +1,4 @@
-# Pump Methods
-
 The methods and instance variables of the Pump are used by programmers to define and perform the work of the pump.
-
-
 
 ## Pump Methods
 
