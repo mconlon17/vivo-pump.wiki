@@ -1,7 +1,7 @@
 You will want to have organizations in your VIVO for a number of reasons:
 
 1. Organizations are the units of your institution -- your colleges, academic departments, administrative
-units, and laboratories.
+units, and laboratories.  By representing your organization and its structure (which organizations are parts of others) you will be able to produce reports and visualizations based on your organizational structure, and answer questions such as number of faculty per organization, number of mentors, expertise at the organizational level, productivity and other other assessments.
 1. Organizations are the places where your people had positions prior to being at your institution.
 1. Organizations are the places where your people were educated.
 1. Organizations are the places that provided grant funding to your organization.
