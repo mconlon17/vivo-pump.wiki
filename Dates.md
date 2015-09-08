@@ -23,3 +23,25 @@ VIVO Supports the concept of "date precision."  This is a little unusual in the 
 
 We can pre-load VIVO with dates using the dates example in Simple VIVO.  We can set a range of dates that will be useful for our VIVO, generate them and update our VIVO with them.  Subsequent updates can use the dates that are already in VIVO, rather than making more.
 
+# examples/dates
+
+The dates folder in examples has everything we need to pre-load our VIVO with dates.  
+
+`gen_dates.py` is an optional Python program for generating a spreadsheet of dates data.  By default it generates dates from Jan 1, 1800 to Dec 31, 2050.  This should be more than enough for many VIVOs.  Dates are generated for each year, for each year/month combination and for each date in the range.  By modifying `gen_dates.py` it can produce dates in any range.
+
+`dates.txt` is a tab delimited spreadsheet ready for the pump.
+
+`sv.cfg` is a config file that defines the dates update.  You will need to edit this to supply query parameters for your site.  Your system administrator will be able to supply you with appropriate query parameters.
+
+`date_def.json` is a definition file for putting dates in VIVO.  It defines three columns: 1) uri, 2) Precision, and 3) Date.
+
+`datetime_precision_enum.txt` is an enumeration of the VIVO datetime precisions that allow the use of short codes "y", "ym" and "ymd" for the precisions described above.
+
+To run the example, use:
+
+```
+python sv.py
+```
+
+The result will be two files: `date_add.rdf` and `date_sub.rdf`  Use the VIVO system administration interface to add `date_add.rdf` to your VIVO.  The result will be 94,439 dates.  You should never have to worry about dates again.
+
