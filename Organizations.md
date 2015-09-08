@@ -25,7 +25,7 @@ home_page | the URL of the home page of the organization
 email | The email address of the organization
 phone | The phone number of the organization
 within | The name of another organization which is the parent of this one
-address1  Address line 1 for the organization
+address1 | Address line 1 for the organization
 address2 | Address line 2 for the organization
 city | The name of the city of the organization
 state | The name of the state of the organization
