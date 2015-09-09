@@ -6,14 +6,22 @@ The Pump has four methods.  None of the pump methods have parameters.  Each is c
 
 ### summarize
 
-The summarize() method describes the operation that will be performed by the Pump as configured.  It lists the values of the instance variables, the enumerations, the get_query, and the update_def.
+The summarize() method describes the operation that will be performed by the Pump as configured.  It lists the values of the instance variables, the enumerations, the get_query, and the update_def. A single string with newlines is produced.
 
 ````python
 p = Pump()
-p.summarize()
+print p.summarize()
 ```
 
 ### serialize
+
+The serialize methods produces a string version of the instance variables and update definition.
+
+```pythoin
+p = Pump()
+print p.serialize() 
+
+Future:  Should be suitable for round tripping back into the Pump as a state.  
 
 ### get
 
