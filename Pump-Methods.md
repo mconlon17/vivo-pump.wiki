@@ -43,7 +43,3 @@ add_file = open(args.rdfprefix + '_add.rdf', 'w')
 print >>add_file, add_graph.serialize(format='nt')
 add_file.close()
 ```
-
-## Instance variables
-
-See [Pump Arguments](https://github.com/mconlon17/vivo-pump/wiki/pump-arguments)
