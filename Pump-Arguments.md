@@ -27,3 +27,20 @@ Describe the arguments to the pump
         'config': 'sv.cfg',
         'verbose': False,
         'nofilters': False
+
+## Pump calling sequence
+
+## Instance variables
+
+        self.update_def = read_update_def(json_def_filename)
+        self.update_data = None
+        self.original_graph = None
+        self.update_graph = None
+        self.filter = not nofilters
+        self.enum = load_enum(self.update_def)
+        self.json_def_filename = json_def_filename
+        self.verbose = verbose
+        self.intra = intra
+        self.inter = inter
+        self.out_filename = out_filename
+        self.query_parms = query_parms
