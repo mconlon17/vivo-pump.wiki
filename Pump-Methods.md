@@ -26,7 +26,7 @@ Future:  Should be suitable for round tripping back into the Pump as a state.
 
 ### get
 
-get() performs the Pump get operation, querying VIVO according to the definition, returning a spreadsheet data structure, and writing that structure to the output file specified by the Pump instance variables.  get() returns the number of rows in the output spreadsheet.
+get() performs the Pump get operation, querying VIVO according to the definition, creating a spreadsheet data structure, and writing that structure to the output file specified by the Pump instance variables.  get() returns the number of rows in the output spreadsheet.
 
 ### update
 
