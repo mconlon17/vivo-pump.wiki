@@ -17,9 +17,10 @@ print p.summarize()
 
 The serialize methods produces a string version of the instance variables and update definition.
 
-```pythoin
+```python
 p = Pump()
 print p.serialize() 
+```
 
 Future:  Should be suitable for round tripping back into the Pump as a state.  
 
