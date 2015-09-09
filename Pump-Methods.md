@@ -8,7 +8,7 @@ The Pump has four methods.  None of the pump methods have parameters.  Each is c
 
 The summarize() method describes the operation that will be performed by the Pump as configured.  It lists the values of the instance variables, the enumerations, the get_query, and the update_def. A single string with newlines is produced.
 
-````python
+```python
 p = Pump()
 print p.summarize()
 ```
