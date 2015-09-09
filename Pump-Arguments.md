@@ -1,4 +1,4 @@
-Describe the arguments to the pump
+The Pump calling sequence, the Simple VIVO arguments, and the Pump instance variables are all aligned.  Simple VIVO arguments have full access to all elements of the calling sequence and all elements of the calling sequence can be accessed by setting instance variable values.
 
         'action': 'summarize',
         'defn': 'pump_def.json',
