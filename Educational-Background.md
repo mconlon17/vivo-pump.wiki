@@ -26,3 +26,10 @@ The python program `make_enum.py` can be used to update four of these enumeratio
 The field of study enumeration is managed by hand -- if you have fields of study that you would like to be able to 
 represent in VIVO, edit the field_enum.txt file with a text editor and add a row for each such field of study.
 
+## get and update as always
+
+1. Edit your `sv.cfg` file to provide the query parameters for your VIVO.  Your system administrator can help you with this.
+1. Run get:
+
+    python sv.py -a get
+
