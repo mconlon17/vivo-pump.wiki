@@ -31,7 +31,7 @@ represent in VIVO, edit the field_enum.txt file with a text editor and add a row
 1. Edit your `sv.cfg` file to provide the query parameters for your VIVO.  Your system administrator can help you with this.
 1. Run get:
 
-    python sv.py -a get
+    `python sv.py -a get`
 
 The result will be a degrees.txt file which you can open in a spreadsheet to edit the degrees for your people. Every value you enter in each of the columns should be a value in one of the enumerations.  Each column has its own enumeration.
 
@@ -43,7 +43,7 @@ Once you have a spreadsheet with degrees that you would like to use to update VI
 
 1. Run update
     
-    python sv.py -a update
+    `python sv.py -a update`
 
 The information in your `degrees.txt` file will be used to update degree information in VIVO.
 
