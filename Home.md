@@ -12,7 +12,7 @@ uses the definition file and the data in VIVO to create a spreadsheet.  Schemati
                                            + definition file
   
 The same definition file can be used for get and update, and the spreadsheet resulting from a get can be used in a
-subsequent update, providing a "round trip" capability.  That is, you can get" data, improve it manually or
+subsequent update, providing a "round trip" capability.  That is, you can "get" data, improve it manually or
 programmatically, and use it to "update" VIVO.
 
 ## Work in Progress
