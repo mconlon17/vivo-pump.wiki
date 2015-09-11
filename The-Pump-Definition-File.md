@@ -57,6 +57,20 @@ The entity_def includes elements used to describe the rows of the spreadsheet.
 
 ### entity_sparql\*
 
+Entity sparql will be used by the Pump to select the entities to represent the rows in your spreadsheet.  You may have a simple entity_sparql such as:
+
+    ?uri a foaf:Person .
+
+The rows in your spreadsheet will be all people in your VIVO.
+
+But you may need further restriction, as in:
+
+    ?uri a vivo:FacultyMember . ?uri ufVivo:homeDept <http://vivo.ufl.edu/ndividual/n123123> .
+
+where we are asking for all faculty members in the Chemistry department.  Using a restricted `entity_def`, you can limit the number of rows in your spreadsheet, or partition the data management task into pieces to be done by different people.
+
+`entity_sparql` always refers to the entities to be select as "`?uri`.  `entity_sparql` must be valid SPARQL statements, each ending with a period as shown above.
+
 ### type\*
 Indicates the rdf:type of each row of the spreadsheet.  In an update, each new entity will have this type.  The VIVO
 inferencer will supply "parent" types from the ontology.  So, for example, indicating that the rows are type
