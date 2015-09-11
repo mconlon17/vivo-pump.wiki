@@ -229,9 +229,14 @@ A common case for multiple values is type of an entity.  Many entities have mult
 
 Used to specify values that must be included by default in a multi-valued predicate.
 
+include is optional.  Use include when you want to be sure that the multi-valued predicate always includes the
+values you give in include.  include is a list.  You can specify as many values as you need in an include list.
+
+Not: You do not need to include inferred values in an include list.  The VIVO inferencer will supply additional types for entities.  
+
 #### object\*
 
-The "object" key name is required in each element of the path.  See above.
+The "object" key name is required in each element of the path.  See above.  The "object" key name 
 
 ##### datatype
 
