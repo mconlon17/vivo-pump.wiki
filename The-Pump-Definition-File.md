@@ -125,11 +125,9 @@ to specify desired columns that will not be processed.  For example:
     notes: [
     ]
     
-is valid and indicates that the spreadsheet has (update) or will have (get) a column called "notes".  Nothing will be
-done with this column.
+is valid and indicates that the spreadsheet has (update) or will have (get) a column called "notes".  Nothing will be done with this column.
 
-A length one list indicates that the entity has a predicate which has an object. Many VIVO attributes can be specified
-using length one paths.  A common example is label.  The label of an entity is specified using a triple of the form
+A length one list indicates that the entity has a predicate which has an object. Many VIVO attributes can be specified using length one paths.  A common example is label.  The label of an entity is specified using a triple of the form
 
     <entity_uri>  rdfs:label  "label_literal_value"
     
@@ -206,15 +204,26 @@ length four paths will be flagged as invalid.
 
 #### predicate\*
 
-The "predicate" key name is required in each element of the path.  See above.
+The "predicate" key name is required in each element of the path.  See above.  By setting values of the predicate (see below) you can define the path from the entity to the value in the spreadsheet.
 
 ##### ref\*
 
-Used to specify the uri of the predicate
+Used to specify the uri of the predicate.  
+
+Example:  You wish to manage people.  You have a column in the spreadsheet called "name."  You want to associate values in that column to the `rdfs:label` of the person entity.  To do this, you set the "ref" attribute of the
+"predicate" entry to "http://www.w3.org/2000/01/rdf-schema#label"
 
 ##### single\*
 
 Used to indicate whether the predicate is single valued (true) or multi-valued (false).
+
+If you specify "true" for single, the Pump will warn you if it finds multi-valued values for the predicate.  Your value will replace *all* the values in VIVO.
+
+If you specify "false" for single, the Pump will expect you to supply all the values for the predicate.  If you specify one value, *all* the values in VIVO will be replaced with the value you specify.  If you specify 3 values and VIVO has two, the Pump will compare the values you specify with the values in VIVO and add and remove values as needed to insure that the values you specify are the values with that will be in VIVO.
+
+Example:  VIVO has values "a" and "b" for an attribute.  You specify the attribute is "single": false. You specify values "b";"c";"d"  VIVO will remove "a", leave "b" as is, and add "c" and "d" as values for the attribute.
+
+A common case for multiple values is type of an entity.  Many entities have multiple types.  An organization may be a funding organization and a research organization, for example.  When specifying "single": false, you must specify all the values.
 
 ##### include
 
