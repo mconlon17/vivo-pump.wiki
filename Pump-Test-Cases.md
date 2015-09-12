@@ -10,28 +10,28 @@ filter improvements to the data.  Subsequent round trips will be operating on th
 
 # Element level Tests
 
-Individual elements in the spreadsheet are identified by row (entity) and column (path definition).  Path definitions lead to objects in VIVO triples.  
+Individual elements in the spreadsheet are identified by row (entity) and column (path definition).  Path definitions lead to objects in VIVO triples.  Tests are conducted with and without qualifiers.
 
-Unique|	Length|  ADC  | Examples
-------|-------|-------|------------
- Yes  |    1  |   Add | Building Abbreviation
- Yes  |    1  | Change| Building Abbreviation
- Yes  |    1  | Delete| Building Abbreviation
- Yes  |    2  |   Add | Org Mailing Address Zip
- Yes  |    2  | Change| Org Mailing Address Zip
- Yes  |    2  | Delete| Org Mailing Address Zip
- Yes  |    3  |   Add | Grant Start Date
- Yes  |    3  | Change| Grant Start Date
- Yes  |    3  | Delete| Grant Start Date
- No   |    1  |   Add | Person type(s); Person Research Area(s)
- No   |    1  | Change| Person type(s); Person Research Area(s)
- No   |    1  | Delete| Person type(s); Person Research Area(s)
- No   |    2  |   Add | Grant Investigators; Org URL
- No   |    2  | Change| Grant Investigators; Org URL
- No   |    2  | Delete| Grant Investigators; Org URL
- No   |    3  |   Add | Do we have an example?
- No   |    3  | Change| ?
- No   |    3  | Delete| ?
+Unique|	Length|  ADC  | Qual |Examples
+------|-------|-------|------|------
+ Yes  |    1  |   Add | No   | Building Abbreviation
+ Yes  |    1  | Change| No   | Building Abbreviation
+ Yes  |    1  | Delete| No   | Building Abbreviation
+ Yes  |    2  |   Add | No   | Org Mailing Address Zip
+ Yes  |    2  | Change| No   | Org Mailing Address Zip
+ Yes  |    2  | Delete| No   | Org Mailing Address Zip
+ Yes  |    3  |   Add | No   | Grant Start Date
+ Yes  |    3  | Change| No   | Grant Start Date
+ Yes  |    3  | Delete| No   | Grant Start Date
+ No   |    1  |   Add | No   | Person type(s); Person Research Area(s)
+ No   |    1  | Change| No   |Person type(s); Person Research Area(s)
+ No   |    1  | Delete| No   |Person type(s); Person Research Area(s)
+ No   |    2  |   Add | No   |Grant Investigators; Org URL
+ No   |    2  | Change| No   |Grant Investigators; Org URL
+ No   |    2  | Delete| No   |Grant Investigators; Org URL
+ No   |    3  |   Add | No   |Do we have an example?
+ No   |    3  | Change| No   |?
+ No   |    3  | Delete| No   |?
 
 # Functional and component tests
 
