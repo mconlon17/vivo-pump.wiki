@@ -26,7 +26,7 @@ addressed.
 ## Testing the Pump
 
 * [Test Case Overview](https://github.com/mconlon17/vivo-pump/wiki/test-case-overview)
-* [Simple VIVO Tests](https://github.com/mconlon17/vivo-pump/wiki/simple-vivo-tests)
+* [Simple VIVO Tests](https://github.com/mconlon17/vivo-pump/wiki/simple-vivo-test-cases)
 
 ## The Pump API
 
