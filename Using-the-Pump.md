@@ -14,3 +14,13 @@ import pump
 p = Pump(defn='my_def.json', src='my_src.txt')
 p.get()
 ```
+
+In the example below, a Pump is created with a definition file name and a source file name.  An update is performed.
+The update uses the definition to identify data in VIVO and compares it to data in the source file.  Source file
+data values are used to update VIVO.  Following the update, VIVO contains the values from the source file.
+
+```python
+import pump
+p = Pump(defn='my_def.json', src='my_src.txt')
+p.update()
+```
