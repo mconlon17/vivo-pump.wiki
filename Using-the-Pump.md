@@ -9,6 +9,6 @@ a method on it:
 
 ```python
 import pump
-p = Pump(defn='my_definition_file.json')
-p.get('my_spreadsheet.csv')
+p = Pump(defn='my_def.json', src='my_src.txt')
+p.get()
 ```
