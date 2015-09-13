@@ -2,9 +2,15 @@
 
 ## Could VIVO ever be "simple"?
 
-VIVO provides and integrated view of the scholarly work of your organization.  The scholarly work of your organization is complex -- faculty, research staff, their activities and accomplishments.  
+VIVO provides an integrated view of the scholarly work of your organization.  The scholarly work of your organization is complex -- faculty, research staff, their activities and accomplishments.  And these are connected to each other and to institutions, journals, dates, and concepts.  
+
+Let's think about VIVO as being about people.  In the figure below, we see people in the center of the diagram.  Things "below" the people are things that exist in the academic environment and can exist in your VIVO without reference to people.  As we think about managing data in VIVO, and in building a VIVO, these things represent the place to start.  We can put these things in VIVO and expect them to be there when we begin to put in people and journals.
+
+The things at the top of the figure are the details of the scholarly record of people.  They represent the things that will appear on a person's curriculum vitae.
 
 ![Simple VIVO Domains](https://raw.githubusercontent.com/wiki/mconlon17/vivo-pump/Simple-VIVO-Domains.png)
+
+VIVO is great at representing all these things and more.  But to keep it "simple," we will focus on the domains in the diagram.
 
 ## The Basic Idea
 
