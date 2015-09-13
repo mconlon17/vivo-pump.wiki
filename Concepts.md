@@ -1,0 +1,1 @@
+Yes!  We will manage concepts with Simple VIVO.  Skos style with hierarchy.  Cool!
