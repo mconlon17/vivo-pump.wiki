@@ -1,5 +1,11 @@
 *a command line tool for managing data in VIVO using spreadsheets*
 
+## Could VIVO ever be "simple"?
+
+VIVO provides and integrated view of the scholarly work of your organization.  The scholarly work of your organization is complex -- faculty, research staff, their activities and accomplishments.  
+
+![Simple VIVO Domains](http://https://github.com/mconlon17/vivo-pump/wiki/Simple-VIVO-Domains.png)
+
 ## The Basic Idea
 
 What if we could manage the data in VIVO using spreadsheets?
