@@ -30,3 +30,39 @@ python sv.py -c uf_production_sv.cfg
 ```
 
 # Config file parameters
+
+A sample config file `sv.cfg` is shown below.  
+
+## Sections
+
+Sections have names of the form `[sectionname]`  There are three section headers in the config file.  They can appear in any order.
+
+``[sparql]``  specifies parameters to be used to access your VIVO.  
+
+``[pump]`` specifies parameters to be used to perform Pump operations.
+
+    [sparql]
+    queryuri = http://localhost:8080/vivo/api/sparqlQuery
+    username = vivo_root@school.edu
+    password = v;bisons
+    prefix =
+        PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+        PREFIX xsd:   <http://www.w3.org/2001/XMLSchema#>
+        PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+        PREFIX vitro: <http://vitro.mannlib.cornell.edu/ns/vitro/0.7#>
+        PREFIX bibo: <http://purl.org/ontology/bibo/>
+        PREFIX event: <http://purl.org/NET/c4dm/event.owl#>
+        PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+        PREFIX obo: <http://purl.obolibrary.org/obo/>
+        PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+        PREFIX uf: <http://vivo.school.edu/ontology/uf-extension#>
+        PREFIX vitrop: <http://vitro.mannlib.cornell.edu/ns/vitro/public#>
+        PREFIX vivo: <http://vivoweb.org/ontology/core#>
+    [pump]
+    action = get
+    verbose = false
+    nofilters = false
+    defn = position_def.json
+    src = position_update_data.txt
+    uriprefix = http://vivo.school.edu/individual/n
