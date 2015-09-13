@@ -62,7 +62,20 @@ Sections have names of the form `[sectionname]`  There are three section headers
     [pump]
     action = get
     verbose = false
+    inter = tab
+    intra = ;
     nofilters = false
     defn = position_def.json
     src = position_update_data.txt
     uriprefix = http://vivo.school.edu/individual/n
+
+## Parameters
+
+Parameters take the form `name = value`.  All parameters are optional.  Parameters must appear in the appropriate section.  Within the section, the parameters may appear in any order.  The parameters that may appear in each section are defined below.
+
+Section | Possible parameters
+--------+--------------------
+sparql  | queryuri, username, password, prefix
+pump    | action, verbose, inter, intra, nofilters, defn, src, uriprefix
+
+Each is described below.
