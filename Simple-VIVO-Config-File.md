@@ -79,3 +79,22 @@ sparql  | queryuri, username, password, prefix
 pump    | action, verbose, inter, intra, nofilters, defn, src, uriprefix
 
 Each is described below.
+
+`queryuri` gives the URI of the SPARQL API interface to your VIVO.  That is, the URI that will be used to make queries to your VIVO.  This URI is new in VIVO 1.6.  The Pump requires VIVO 1.6 or later.  The sample value is for a VIVO Vagrant, a test instance.
+
+`username`  gives the username (VIVO may call this "email") for an account that is authorized on your VIVO to execute the VIVO SPARQL API.
+
+`password`  gives the password of the account that is authorized on your VIVO to execute the VIVO SPARQL API.  That is, the password to the account specified by the `username`
+
+`prefix`  gives the SPARQL prefix for your VIVO.  SPARQL queries typically use PREFIX statements to simplify the specification of URI in SPARQL statements.  The value of the prefix parameter should be the collection of PREFIX statements used at your VIVO.  Note that formatting of the parameter -- each PREFIX statement begins on a new line, including the first one.  Each is indented by four spaces.  This is recommended.
+
+Note: All parameters are optional.  If a parameter is not specified, the Pump software will supply a default value.  But the default values for the Pump software are set for a VIVO Vagrant, not your VIVO.  You should consider the four parameters above to be required for your `sv.cfg`.
+ 
+`action`
+`verbose` 
+`inter`
+`intra`
+`nofilters`
+`defn`
+`src`
+`uriprefix`
