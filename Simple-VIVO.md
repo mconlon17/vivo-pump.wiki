@@ -142,6 +142,7 @@ Follow one of the provided scenarios to manage data in your VIVO. The most commo
 
 * [Dates](https://github.com/mconlon17/vivo-pump/wiki/dates)
 * [Organizations](https://github.com/mconlon17/vivo-pump/wiki/organizations)
+* [Concepts](https://github.com/mconlon17/vivo-pump/wiki/concepts)
 * [People](https://github.com/mconlon17/vivo-pump/wiki/people)
 * [Positions](https://github.com/mconlon17/vivo-pump/wiki/positions)
 * [Educational Background](https://github.com/mconlon17/vivo-pump/wiki/educational-background)
