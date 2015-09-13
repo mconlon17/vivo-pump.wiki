@@ -4,7 +4,7 @@
 
 VIVO provides and integrated view of the scholarly work of your organization.  The scholarly work of your organization is complex -- faculty, research staff, their activities and accomplishments.  
 
-![Simple VIVO Domains](http://https://github.com/mconlon17/vivo-pump/wiki/Simple-VIVO-Domains.png)
+![Simple VIVO Domains](https://raw.githubusercontent.com/wiki/mconlon17/vivo-pump/Simple-VIVO-Domains.png)
 
 ## The Basic Idea
 
