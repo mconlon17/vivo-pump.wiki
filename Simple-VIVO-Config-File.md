@@ -90,11 +90,19 @@ Each is described below.
 
 Note: All parameters are optional.  If a parameter is not specified, the Pump software will supply a default value.  But the default values for the Pump software are set for a VIVO Vagrant, not your VIVO.  You should consider the four parameters above to be required for your `sv.cfg`.
  
-`action`
-`verbose` 
-`inter`
-`intra`
-`nofilters`
-`defn`
-`src`
-`uriprefix`
+`action` is the desired Pump action.  There are four choices:  update, get, summarize and serialize.  Often these are specified on the command line to override the value in the config file and make explicit what action Simple VIVO is performing.
+
+`verbose` is set to `true` to have the Pump produce output regarding the status and progress of its actions.  The default is `false` which produces limited output showing the the datetime the action started, the number of entities effected, and the datetime the action was completed.
+
+`inter` is the inter field separator character used for your spreadsheets.  a CSV file would have `inter = ,`, a tab separated spreadsheet (recommended) would have `inter = tab`.  Note the word "tab".  the Simple VIVO config file uses this to specify a tab as a field separator.  Another popular choice for field separator is the "pipe" character "|".  Pipe and tab are used as separators because these characters do not appear in literal values in VIVO.
+
+`intra` is the intra field separator character used to separate multiple values in a single spreadsheet cell.  The default is a semicolumn.
+
+`nofilters`  set to `true` indicates that filters specified in the definition file should not be used.  Set to `false` indicates filters are to be used as normal.
+
+`defn`  specifies the name of the file that contains the definition file, in JSON format, to be used by Simple VIVO.
+
+`src`  specifies the name of the input source file (for update) or output file (for get).
+
+`uriprefix`  indicates the format of any URI to be created by the update process.  URI will have random digits following the prefix.  So, for example, if your prefix is `http://vivo.school.edu/n`, Simple VIVO will create 
+new entities with URI that look like `http://vivo.school.edu/nxxxxxxxx` where `xxxxxxxx` are random digits.
