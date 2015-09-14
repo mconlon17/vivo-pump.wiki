@@ -1,1 +1,0 @@
-Similar to Awards and Honors.  A time-based  relationship between a course instance and an instructor.
