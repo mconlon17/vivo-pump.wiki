@@ -14,7 +14,7 @@ VIVO Pump is a tool for managing VIVO data using spreadsheets.
     [Journals](https://github.com/mconlon17/vivo-pump/wiki/journals), 
     [Authors](https://github.com/mconlon17/vivo-pump/wiki/authors)
     * [Grants](https://github.com/mconlon17/vivo-pump/wiki/grants)
-    * [Teaching](https://github.com/mconlon17/vivo-pump/wiki/teaching), 
+    * [Courses](https://github.com/mconlon17/vivo-pump/wiki/courses), 
     [Mentoring](https://github.com/mconlon17/vivo-pump/wiki/mentoring)
     * [Service](https://github.com/mconlon17/vivo-pump/wiki/service)
     * [Simple VIVO Config File](https://github.com/mconlon17/vivo-pump/wiki/simple-vivo-config-file)
