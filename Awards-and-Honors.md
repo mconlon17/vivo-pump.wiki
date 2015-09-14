@@ -50,10 +50,8 @@ John Smith earns a lifetime achievement award from the American Cancer Society i
 
 1. Use the Site Admin interface to add "ACS Lifetime Achievement Award" as an award.
 
-1. Update the enumerations.
+1. Update the enumerations.  Now all four elements of the award receipt are in your VIVO and you can add a row to your awards.txt spreadsheet that looks like
 
-Now all four elements of the award receipt are in your VIVO and you can add a row to your awards.txt spreadsheet that
-looks like
     John Smith  ACS Lifetime Achievement Award  American Cancer Society 2015
     
 1. Run
