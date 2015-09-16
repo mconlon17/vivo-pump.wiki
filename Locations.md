@@ -36,7 +36,7 @@ loaded into your VIVO and used to provide references for events and other VIVO e
 locations.
 
 
-## Manage Campus Building using Simple VIVO
+## Manage Campus Buildings using Simple VIVO
 
 Buildings are locations.  Each has a name, a URL (may point to an enterprise system, an existing university web page 
 about the building, historical information, or any other information resource about the building), a latitude and
