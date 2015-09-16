@@ -2,14 +2,7 @@ VIVO can store information about locations such as cities, buildings, and campus
 be used to manage all your locations, or you may choose to use source files specific to different kinds of locations -- 
 one for cities, one for buildings, one for campuses.
 
-Lots of things are locations.  The most common are:
-
-1. campuses
-1. buildings
-1. countries
-1. cities
-
-but see the file location_types.txt for a complete list of VIVO location types.
+Many types of things are locations.  The most common are campuses, buildings, countries, and cities, but see the file `examples\locations\location_types.txt` for a complete list of VIVO location types.
 
 Regardless of the type of location, each location has:
 
@@ -20,7 +13,7 @@ within a campus.
 1. latitude.  Negative is south.
 1. longitude.  Negative is west.
 
-We can use the one Simple VIVO scenario to manage all of our locations.
+We can use one Simple VIVO scenario to manage all of our locations.
 
 1. See `locations.txt` for sample locations.  
 1. Using a spreadsheet, edit this file to remove locations that you do not wish to have in your VIVO.
