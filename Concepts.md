@@ -29,3 +29,10 @@ Use a spreadsheet program such as Excel or Numbers to open `concepts.txt` Edit a
 Use
 
     python sv.py -a update
+
+Each time you wish to update your concepts -- add new concepts, add narrower or broader concepts to existing concepts, change the labels of concepts -- you can repeat the steps above: 
+
+1. update the enumerations using `make_enum`
+1. get the concepts from your VIVO into a spreadsheet using `sv.py -a get`
+1. edit the concepts using a spreadsheet program
+1. update VIVO using `sv.py -a update`
