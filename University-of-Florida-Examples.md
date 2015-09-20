@@ -9,32 +9,26 @@ The University of Florida examples have several characteristics that distinguish
 
 ## The UF domains
 
-# Domains in order of implementation
-
 1. Orgs
     * Organization data management -- management via spreadsheet.  No institutional data
-    * **Complete**
 1. People
     * Ensure UF business rules
     * Manage UFCurrentEntity
     * Support excluding people from automated edited
-    * **Complete**
 1. Position Management
     * Support UF terminology and business rules
     * Exclude positions in protected departments
     * Improve position titles
     * Manage types
-    * **Complete**
 1. Papers
     * Ingest from PubMed IDs
     * Ingest from DOI
     * Ingest from CSV (bibTex to CSV)
 1. Courses
-    * **Complete**
+    * Include common course number.  Serve as the abstraction layer for course sections, much as awards have AwardReceipt and Award, and degrees have AwardedDegree and AcademicDegree, UF recognizes CourseSection (as taught) and Course (model).
 1. Course Sections
     * Link to courses, instructors, terms
 1. Sponsors
     * With UF sponsorid
-    * **Complete**
 1. Grants
     * Linked to departments, datetimes, cois, pis, invs
