@@ -9,9 +9,6 @@ Features are numbered simply to make referring to them easier.  The numbering do
 # Possible Future Features
 
 1. Refactor two_step and three_step as recursive.  Pump should support any path length through recursive application of path. Need to be clever about "one back" and one forward" and then it should be feasible. Will take a good lucid morning.
-1. Simple VIVO should read and write from stdin and stout respectively.  Support stdin and stdout as sources and sinks for source data.  As in:
-```
-filter | filter | python sv.py | cat > file
-```
+1. Simple VIVO should read and write from stdin and stout respectively.  Support stdin and stdout as sources and sinks for source data.  As in: `filter | filter | python sv.py | cat > file`
 1. Simple VIVO should put data directly into VIVO with the need to write a file of RDF to be loaded manually. 
 
