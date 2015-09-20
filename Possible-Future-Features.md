@@ -10,5 +10,10 @@ Features are numbered simply to make referring to them easier.  The numbering do
 
 1. Refactor two_step and three_step as recursive.  Pump should support any path length through recursive application of path. Need to be clever about "one back" and one forward" and then it should be feasible. Will take a good lucid morning.
 1. Simple VIVO should read and write from stdin and stout respectively.  Support stdin and stdout as sources and sinks for source data.  As in: `filter | filter | python sv.py > file`
-1. Simple VIVO should put data directly into VIVO with the need to write a file of RDF to be loaded manually. 
+1. Simple VIVO should put data directly into VIVO with the need to write a file of RDF to be loaded manually.
+1. Add support for auto-generated labels.  When adding awards and honors, the VIVO interface auto generates a label for the AwardReceipt.  Without that label, the award receipt displays its uri in the interface. When adding degrees, the VIVO interface does the same thing -- auto generates a label for the AwardedDegree.  We could just add a label field to each def and require the data manager to supply the label.  And a simple Excel function would auto generate labels in the spreadsheet. 
+1. Support round tripping of the output of serialize.  The Pump serialize method was envisioned as a means of round tripping a text description of the state of the Pump for the purpose of restarting or recreating a Pump. To do this we will need:
+    1. A complete description of the Pump state in serialize -- all instance variable values, update_def
+    1. A means to define Pump via the output of serialize, as in `q = Pump.define(p.serialize())` should `define` Pump q to be the same as Pump p.
+1. Add an example regarding human subject studies.  UF will allow its approved human subject studies to be posted in VIVO and associated with investigators.  This is a  great resource for understanding scholarship in clinical research.  Will need to verify data model (draw a Vue figure, run it through ontology groups), then gather data, map, test.
 
