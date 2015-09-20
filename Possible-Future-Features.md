@@ -16,4 +16,8 @@ Features are numbered simply to make referring to them easier.  The numbering do
     1. A complete description of the Pump state in serialize -- all instance variable values, update_def
     1. A means to define Pump via the output of serialize, as in `q = Pump.define(p.serialize())` should `define` Pump q to be the same as Pump p.
 1. Add an example regarding human subject studies.  UF will allow its approved human subject studies to be posted in VIVO and associated with investigators.  This is a  great resource for understanding scholarship in clinical research.  Will need to verify data model (draw a Vue figure, run it through ontology groups), then gather data, map, test.
-
+1. Implement American Universities data management in `uf_examples`. American Universities is a web site at UF used to list "all" accredited universities in the United States offering bachelor's degrees and above.  See http://clas.ufl.edu/au 
+    1. Create separate def for american universities.  Web address, name, type
+    2. Add `rdf:type` for american universities to UF VIVO
+    3. Add python script for producing american universities web insert
+As a UF Example. It uses a UF ontology extension
