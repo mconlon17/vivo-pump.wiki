@@ -8,6 +8,7 @@ Features are numbered simply to make referring to them easier.  The numbering do
 
 # Possible Future Features
 
+1. Add handler for photos. When a user specifies a photo filename as data, a handler should be available as part of the definition that can process the file, create a thumbnail, put the thumbnail and photo in appropriate places in the VIVO file system and generate the appropriate RDF.
 1. Refactor two_step and three_step as recursive.  Pump should support any path length through recursive application of path. Need to be clever about "one back" and one forward" and then it should be feasible. Will take a good lucid morning.
 1. Simple VIVO should read and write from stdin and stout respectively.  Support stdin and stdout as sources and sinks for source data.  As in: `filter | filter | python sv.py > file`
 1. Simple VIVO should put data directly into VIVO with the need to write a file of RDF to be loaded manually.
