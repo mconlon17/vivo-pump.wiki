@@ -1,18 +1,18 @@
 Grants are a bit more complex than some of the other entities we have been managing using Simple VIVO.  Grants
 have the following columns:
 
-1. Local award ID -- that is, what number of other identifier does your institution give this grant
-1. Title
-1. Direct costs -- all years
-1. Total award amount -- all years, direct plus indirect
-1. Principal investigators -- one or more principal investigators
-1. Co-principal investigators -- any number of co-principal investigators
-1. Investigators -- any number of investigators
-1. Concepts -- any number of concepts identifying subject areas for the grant
+1. Local award ID -- that is, what number, or other identifier, does your institution give this grant
+1. Title -- the title of the grant.  This should be spelled out -- do not use abbreviations.  There is no length limit.
+1. Direct costs -- all years -- a number without a dollar sign and with decimals as needed.  For example `43506.45`
+1. Total award amount -- all years, direct plus indirect.  Same format as direct costs.
+1. Principal investigators -- one or more principal investigators.  Investigators are specified using their orcid ID and separated by your intra field delimiter.
+1. Co-principal investigators -- any number of co-principal investigators.  Specified using orcid, separated by intra field delimiter.
+1. Investigators -- any number of investigators.  Specified using orcid, separated by intra field delimiter.
+1. Concepts -- any number of concepts identifying subject areas for the grant.  Concepts are specified by name as they appear in the`concept-enum.txt` file. Concepts are separated by the intra field delimiter
 1. Start date in the form yyyy-mm-dd
 1. End date in the form yyyy-mm-dd
-1. Administering unit
-1. Sponsor
+1. Administering unit.  Specified by name as they appear in `dept_enum.txt`
+1. Sponsor.  Specified by name as they appear in `sponsor_enum.txt`
 1. Sponsor's award ID -- how does the sponsor refer to this grant.  The National Institutes of Health in the US, for
 example, gives its grants award ID that look like R01DK22343
 1. URI in VIVO.  Blank if you are adding the grant.  VIVO URI returned by get.
