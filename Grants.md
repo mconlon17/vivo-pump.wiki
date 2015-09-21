@@ -30,6 +30,10 @@ Each should have an ORCID, and the ORCID for each investigator should be in your
 adding ORCID to people.
 1. `sponsor_enum.txt` lists the sponsors (funding organizations) in your VIVO.
 
+Each attribute is optional.  You may add a grant with very little information and provide improved values for attributes in subsequent updates.
+
+As always, your spreadsheet values will be non-blank if you would like to specify a value for the attribute, blank if you would like to have VIVO remain unchanged, and "None" if you would like to remove the attribute's value from VIVO.
+
 ## The Basic steps
 
 1. Use `make_enum.py` to prepare the enumerations for grants
