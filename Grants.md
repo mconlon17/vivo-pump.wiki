@@ -28,7 +28,7 @@ as described below.
 1. `orcid_enum.txt` lists your investigators by ORCID.  ORCID is used to identify your investigators.  
 Each should have an ORCID, and the ORCID for each investigator should be in your VIVO.  See examples/people for
 adding ORCID to people.
-1. `'sponsor_enum.txt` lists the sponsors (funding organizations) in your VIVO.
+1. `sponsor_enum.txt` lists the sponsors (funding organizations) in your VIVO.
 
 ## The Basic steps
 
