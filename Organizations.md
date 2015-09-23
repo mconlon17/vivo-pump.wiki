@@ -45,17 +45,65 @@ successor | The name of the successor to the organization if it no longer exists
 
 ## Column Notes
 
+uri | The VIVO uri of the organization.  VIVO assigns a uri to every organization in VIVO.
+remove | Used to remove organizations from your VIVO.
+name | The name of the organization precisely as it will appear in VIVO
+home_page | the URL of the home page of the organization
+email | The email address of the organization
+phone | The phone number of the organization
+within | The name of another organization which is the parent of this one
+address1 | Address line 1 for the organization
+address2 | Address line 2 for the organization
+city | The name of the city of the organization
+state | The name of the state of the organization
+zip | the sip code (postal code) of the organization
+abbreviation | An abbreviation for the organization.  "NIH" for the National Institutes of Health, for example
+overview | A paragraph of text regarding the organization
+type| The organization's types.  See below.  Many organizations have multiple types.
+successor | The name of the successor to the organization if it no longer exists
+
 ## Creating `org_enum.txt`
+
+Run `make_enum.py` using:
+
+    python make_enum.py
 
 ## Updating org values in VIVO
 
+1. Get your orgs from vivo using `python sv.py -a get`
+1. Edit `orgs.txt` using a text editor or a spreadsheet.  The file is delimited using the inter field delimiter, which defaults to the tab character.
+1. Update your orgs using ``python sv.py -a update`
+1. Add `org_add.rdf` to VIVO using the Site Admin Load RDF feature
+1. Remove `org_sub.rdf` from VIVO using the Site Admin Remove RDF feature
+1. Update the enumeration using `python make_enum.py`
+1. Repeat these steps to make changes to your organizational data
+
+
 ## Adding orgs to VIVO
+
+Adding orgs is simple -- just edit your spreadsheet to add a row.  Put as much data about the organization as you
+have on the row in the appropriate columns.  Leave the rest of the columns blank.  In particular, leave the `uri` column blank.  Simple VIVO will assign a uri to your organization when it is added.
+
+Follow the rest of the steps described for updating yourorg values.  Adds and updates can be combined in the same spreadsheet.
 
 ## Removing orgs from VIVO
 
+Removing orgs is also very simple -- just edit your spreadsheet and put the word "remove" in the `action` column.
+Each organization that has `remove` in the action column will be removed from VIVO.
+
 ## Maintaining subsets of orgs
+
+You may find that you would like to have different kinds of organizations in different spreadsheets to simplify data management.  For example, you may wish to have your internal organizations in one spreadsheet and external organizations in another.  
+
+To maintain subsets, follow the steps below:
+
+1.  Create appropriate folders for your work.  You may want to manage the two collections from two different folders.
+1. Copy the def file into each folder
+1. Modify the def file to select the orgs of interest.
+1. Copy the sv.cfg file into each folder
+1. Modify the sv.cfg file to use the name of the definition file for your subset.  Modify the rdfprefix and source file name as appropriate to help you manage the subset.
+1. Run your gets and updates as above in each folder for each subset.
 
 # Future
 
 We expect to be able to manage photos of organizations in the future.  Check back here to see if Simple VIVO supports photos.
-
