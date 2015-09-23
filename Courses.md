@@ -29,3 +29,21 @@ For each course taught by an instructor, you will need to know:
 1. The person who taught the course -- by orcid 
 1. The start date for the course -- year month day by value
 1. The end date for the course -- year month day by value.  For example "2015-12-09"
+
+You can use:
+
+    python make_enum.py
+
+to prepare the enumerations for your work.  Then use:
+
+    python sv.py -a get
+
+to get a spreadsheet of your courses.  Add to it, edit, remove as needed.
+
+You can then use:
+
+    python sv.py -a update
+
+to update VIVO to include your changes.
+
+Repeat these four steps -- make_enum, get, edit, update -- whenever you would like to edit your teaching records.
