@@ -14,6 +14,7 @@ The definition file shown below is for a simple example maintaining cities (VIVO
 The entity_def defines the rows of the spreadsheet.  The column_defs define the columns of the spreadsheet.  Each
 column def is a list of "paths."  Each path is a dictionary.  Each dictionary has two named elements -- "predicate" and
 "object".  The predicate element is also a dictionary, as is the object element.  This is the required structure.
+In some cases, a definition will require "closures" to define additional relationships between columns.
 
 The remainder of this document describes the elements, their purpose and whether they are required.
 
@@ -337,3 +338,28 @@ Use a qualifier to specify an additional condition which must be met to specify 
 ##### label
 
 Use the label to specify a label to be added to the intermediate object constructed by the Pump during an update.
+
+## closure_defs
+
+Closure definitions are identical in all ways to column_defs.  They are processed after all column_defs regardless of where they appear in the definition file.
+
+Closures are used to define additional paths required to specify the semantic relationships between between entities.  In most cases, closures are not needed -- paths from the row entity can be defined through the column_defs from row entity to the column value, whether literal or reference.  But in some cases, there are
+relationships between entities referred to from the row entity.
+
+For example, in teaching, the row entity, TeacherRole, has a clear path to the teacher and to the course.  But there
+is also a relationship to be defined between the person and the course.  One might argue that this relationship is
+unnecessary and that would be correct. The relationship could be inferred.  But our semantic inference is not yet
+capable of making the inference between person and course, given the relationships between TeacherRole and person, and TeacherRole and course.  A closure is to to make the assertion between Person and Course.
+
+Just as with any normal column_def, the closure defines a path from the row entity to the column value.  In the
+teaching example, we could define a closure from the TeachingRole to the Course through the Person, thereby
+defining the relationship between the Course and the Person.  Or we could define the closure a length 2 path
+from TeacherRole to Person through the Course, thereby defining the relationship between the Person and the Course.
+The two paths produce the same result -- the Person participates in the Course and the Course has a participant of 
+the Person.  The Closure defines this relationship.
+
+The syntax of the closure_def is identical to the syntax of the column_def.  Any number of closures can appear and
+in any order. All elements of the column_def are available in closure_defs and work the same way.  
+
+The closure_def is just a second chance to use the column data to define additional paths required to represent
+the relationships between the entities.
