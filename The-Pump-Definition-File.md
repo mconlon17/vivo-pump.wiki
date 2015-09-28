@@ -363,3 +363,37 @@ in any order. All elements of the column_def are available in closure_defs and w
 
 The closure_def is just a second chance to use the column data to define additional paths required to represent
 the relationships between the entities.
+
+For the teaching example, the closure defines a second path from the TeachingRole (row entity) to the course (column entity) through the instructor.  The `closure_def` is shown below:
+
+    "closure_defs": {
+        "course": [
+            {
+                "predicate": {
+                    "single": true,
+                    "ref": "obo:RO_0000052"
+                },
+                "object": {
+                    "literal": false,
+                    "type": "foaf:Person",
+                    "name": "instructor"
+                }
+            },
+            {
+                "predicate": {
+                    "single": true,
+                    "ref": "obo:BFO_0000056"
+                },
+                "object": {
+                    "literal": false,
+                    "enum": "data/course_enum.txt"
+                }
+            }
+        ]
+    },
+
+Notes:
+
+1.  The course is "reused" by the closure to define a second path from the TeacherRole to the course.  See the column_def for the first path.
+2.  The first step in the path is through the instructor.  The object needs a name as an intermediate.
+3.  The instructor step in the path does not need a qualifier.  It is coming from the row entity and there is only one entity that has the predicate relationship to the row entity. 
