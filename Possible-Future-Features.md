@@ -26,3 +26,4 @@ by providing a syntax to specify a mater and merge to the master. "a1" and "a" w
     2. Add `rdf:type` for american universities to UF VIVO
     3. Add python script for producing american universities web insert
 As a UF Example. It uses a UF ontology extension
+1. Refactor the CSV object as a true class.  Rewrite all CSV access.  Class should support column order and empty datasets.
