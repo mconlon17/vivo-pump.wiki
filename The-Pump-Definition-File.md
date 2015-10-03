@@ -224,6 +224,11 @@ Example:  VIVO has values "a" and "b" for an attribute.  You specify the attribu
 
 A common case for multiple values is type of an entity.  Many entities have multiple types.  An organization may be a funding organization and a research organization, for example.  When specifying "single": false, you must specify all the values.
 
+"boolean" is used to indicate that the column is a simple indicator of whether the predicate and the object value should be added or removed from VIVO.  If '' appears in the column, no action is taken.  If '0' or 'None' or 'n'
+or 'no' or 'false' appears in a boolean column, the object value is removed from VIVO if present.  If any other
+value is found in the column, the object value is added to VIVO if not currently in VIVO.  Whenever "boolean" is
+specified, the "object" (see below) must have a "value" (see below).  Failure to provide a value for an object with a boolean predicate is considered an invalid definition.
+
 ##### include
 
 Used to specify values that must be included by default in a multi-valued predicate.
@@ -311,6 +316,13 @@ on the VIVO server.  A photo handler can perform this action.
 
 Intermediate objects in multi-length paths will be generated as needed by an update.  These new intermediate objects
 will be given the type as specified.  The VIVO inferencer will supply all parent types.
+
+#### value
+
+value is used when the predicate processing is boolean. A value for the object is specified using the value parameter.  if the column contains a '0' or 'None' or 'false' or 'n' or 'no', the value is removed from VIVO if present.  If any other value is found in the column, the value is added to VIVO if not currently there.  Blank
+column values are not processed.
+
+Example:  A new research area 'x85' is created and 50 faculty are identified that have the research area.  A spreadsheet of faculty members and an x85 column is defined as boolean with the value 'http://definitinsource/x85'.  The speadsheet contains a '1' in the x85 column for each of the faculty members with the x85 research area.  All other data for the faculty members is unchanged.  The pump will add hasResearArea assertions for each of the fifty faculty.
 
 ##### lang
 
