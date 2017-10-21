@@ -37,7 +37,9 @@ address1 | Address line 1 for the organization
 address2 | Address line 2 for the organization
 city | The name of the city of the organization
 state | The name of the state of the organization
-zip | the sip code (postal code) of the organization
+zip | the zip code (postal code) of the organization
+country_address | the name of the country of the organization
+country_location | the country in which the organization is located
 abbreviation | An abbreviation for the organization.  "NIH" for the National Institutes of Health, for example
 overview | A paragraph of text regarding the organization
 type| The organization's types.  See below.  Many organizations have multiple types.
@@ -54,8 +56,8 @@ Run `make_enum.py` using:
 1. Get your orgs from vivo using `python sv.py -a get`
 1. Edit `orgs.txt` using a text editor or a spreadsheet.  The file is delimited using the inter field delimiter, which defaults to the tab character.
 1. Update your orgs using ``python sv.py -a update`
-1. Add `org_add.rdf` to VIVO using the Site Admin Load RDF feature
-1. Remove `org_sub.rdf` from VIVO using the Site Admin Remove RDF feature
+1. Add `org_add.nt` to VIVO using the Site Admin Load RDF feature.  Select 'N-Triples' as the file type.
+1. Remove `org_sub.nt` from VIVO using the Site Admin Remove RDF feature. Select 'N-Triples as the file type.
 1. Update the enumeration using `python make_enum.py`
 1. Repeat these steps to make changes to your organizational data
 
@@ -78,7 +80,7 @@ You may find that you would like to have different kinds of organizations in dif
 
 To maintain subsets, follow the steps below:
 
-1.  Create appropriate folders for your work.  You may want to manage the two collections from two different folders.
+1. Create appropriate folders for your work.  You may want to manage the two collections from two different folders.
 1. Copy the def file into each folder
 1. Modify the def file to select the orgs of interest.
 1. Copy the sv.cfg file into each folder
